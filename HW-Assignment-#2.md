@@ -27,17 +27,14 @@ Here are the problems for easy reference.
 
 **Draw an inheritance diagram showing the properties you identified for Exercise 1. (Create parent classes as needed, and don't forget the Drawable class at the top.)**
 ***
-### Problem 6.3, Stephens page 139
-
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                    **The following list gives the properties of several business-oriented classes.
-
+### Problem 6.3, Stephens page 139                                                                                                                                                                                                                                                                                                                                                                                                                                                                   **The following list gives the properties of several business-oriented classes.**
 Customer — Name, Phone, Address, BillingAddress, CustomerID
 Hourly — Name, Phone, Address, EmployeeID, HourlyRate
 Manager — Name, Phone, Address, EmployeeID, Office, Salary, Boss, Employees
 Salaried — Name, Phone, Address, EmployeeID, Office, Salary, Boss
 Supplier — Name, Phone, Address, Products, SupplierID
 VicePresident — Name, Phone, Address, EmployeeID, Office, Salary, Managers
-Assuming a Supplier is someone who supplies products for your business, draw an inheritance diagram showing the relationships among these classes. (Hint: Add extra classes if necessary.)**
+**Assuming a Supplier is someone who supplies products for your business, draw an inheritance diagram showing the relationships among these classes. (Hint: Add extra classes if necessary.)**
 ***
 ### Problem 6.6, Stephens page 139
 **Suppose your company has many managerial types such as department manager, project manager, and division manager. You also have multiple levels of vice president, some of whom reprt to other manager types. How could you combine the Salaried, Manager, and VicePresident types you used in Exercise 3? Draw the new inheritance hierarchy.**
