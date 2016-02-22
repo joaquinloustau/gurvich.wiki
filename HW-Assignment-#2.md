@@ -31,7 +31,6 @@ Here are the problems for easy reference.
 
 ### Problem 6.3, Stephens page 139    
                                                                                                                                                                                                                                                                                                                                                                                                                                                                The following list gives the properties of several business-oriented classes.
-
 Customer — Name, Phone, Address, BillingAddress, CustomerID
 Hourly — Name, Phone, Address, EmployeeID, HourlyRate
 Manager — Name, Phone, Address, EmployeeID, Office, Salary, Boss, Employees
