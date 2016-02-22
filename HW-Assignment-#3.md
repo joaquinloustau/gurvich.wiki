@@ -1,3 +1,23 @@
-You should have read the selections from chapters 7 and 8 of the Stephens text, as specified on the readings page. Having done so will assist you in completing the following assignment.
+# Problems from Ch. 7 and Ch. 8
 
-Here are the problems for easy reference.
+### Problem 7.1, Stephens page 169
+***
+### Problem 7.2, Stephens page 170
+***
+### Problem 7.4, Stephens page 170
+***
+### Problem 7.5, Stephens page 170
+***
+### Problem 7.7, Stephens page 170
+***
+### Problem 8.1, Stephens page 199
+***
+### Problem 8.3, Stephens page 199
+***
+### Problem 8.5, Stephens page 199-200
+***
+### Problem 8.9, Stephens page 200
+***
+### Problem 8.11, Stephens page 200
+***
+### Problem 8.12, Stephens page 200
