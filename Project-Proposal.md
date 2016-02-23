@@ -12,8 +12,8 @@ A native iOS app for the Gurvich Museum in Montevideo, Uruguay. With The Gurvich
 *May 22-25, 2000, Creighton University*
 
 
-* Project is extremely scalable, so there will always be possible additions or impovements
-
+* Project is extremely scalable, so there will always be possible additions or improvements
+* Project has technical complexity and will introduce me to new technologies and programming languages such as Swift.
 ## User's Point of View
 
 ## Operations/Technologies
