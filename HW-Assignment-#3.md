@@ -81,6 +81,8 @@ f. You have cash, credit or debit to pay for groceries.
     private static boolean relativelyPrimeController (int a, int b) {     
         return gcd(a,b) == 1; 
     }
+    
+    For n attempts, where n is the number of times we want to test...
 
     public class MyAssertEqualsTest {
          int a = Math.floor(Math.random() * 1,000.000)
