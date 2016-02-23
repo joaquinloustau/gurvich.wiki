@@ -73,7 +73,17 @@ f. You have cash, credit or debit to pay for groceries.
 ### Problem 8.5, Stephens page 199-200
 ***
 ### Problem 8.9, Stephens page 200
+Exhaustive tests are black-box tests because they don’t rely on knowledge of what happens inside the method they are testing.
+
 ***
 ### Problem 8.11, Stephens page 200
+Alice found 5 bugs; Bob 4 and Carmen 5.One can then use each pair of testers to calculate three different Lincoln indexes.
+
+a. Alice & Bob: (5 x 4) / 2 = 10  
+b. Alice & Carmen: (5 x 5) / 2 = 12.5  
+c. Bob & Carmen: (4 x 5) /1 = 20  
+
+One can now take an average of the three to get a rough estimate of (10 + 12.5 + 20) / 3 ≈ 14 bugs. Alternatively, one could assume the worst and plan for 20 bugs. In either case, one ought to continue to track the number of bugs found, so one can revise the estimate when more information becomes available.
+
 ***
 ### Problem 8.12, Stephens page 200
