@@ -12,10 +12,11 @@ The remainder of this document is structured as follows: Section 5.2 contains Fu
 **5.2.2 Database Management Web Interface**   
 5.2.2.1 The Database Management Web Interface (DMWI) shall be displayed in a web page.  
 5.2.2.2 The DMWI shall use normal Hypertext Markup Language (HTML).  
-5.2.2.3 THE DMWI shall consist of two separate pages.  
-5.2.2.1 The Database Management Web Interface shall allow authorized users to add elements (i.e. paintings) to the database.   
-5.2.2.2 The Database Management Web Interface shall allow authorized users to upload photos of paintings to Amazon Simple Storage Service (s3)   
-5.2.2.3 The Database Management Web Interface shall allow unauthorized users to make queries of the 'works' database.
+5.2.2.3 The DMWI shall implement some mechanism of authentication of users.   
+5.2.2.4 THE DMWI shall consist of two separate pages, one for authorized users and one for unauthorized ones.  
+5.2.2.5 The Database Management Web Interface shall allow authorized users to add elements (i.e. paintings) to the database.   
+5.2.2.6 The Database Management Web Interface shall allow authorized users to upload photos of paintings to Amazon Simple Storage Service (s3)   
+5.2.2.7 The Database Management Web Interface shall allow unauthorized users to make queries of the 'works' database.
 
 ### 5.3. Performance Requirements
 5.3.1
