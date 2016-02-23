@@ -1,14 +1,70 @@
 # Problems from Ch. 7 and Ch. 8
 
 ### Problem 7.1, Stephens page 169
+
+    // Use Euclid's algorithm to calculate the GCD.
+    // Algorithm explained:  en.wikipedia.org/wiki/Euclidean_algorithm.
+    private long GCD(long a, long b)
+    {
+        a = Math.Abs(a);
+        b = Math.Abs(b);
+     
+        for (; ; )
+        {
+            long remainder = a % b;
+            if (remainder == 0) return b;
+            a = b;
+            b = remainder;
+       };
+    }
+
+**Write for People, not Computers**
+The real problem is that you’re trying to write comments to explain what the code does and not what it should do. When you tweak the code, you change what it does, so you need to update the comment. That creates a lot of work and that makes programmers reluctant to write comments. If the code is well‐written, the future reader will read the code to see what it actually does. What that person needs is comments to explain what the program is supposed to do. Then debugging becomes an exercise in determining where the program isn’t doing what it’s supposed to be doing.
+
+The problem with the original comments is that they were in no way explanatory of what the code is supposed to do, or why it does it, but instead just repeats what the code does. The code is quite clear and the original comments did not add meaning to it.
 ***
 ### Problem 7.2, Stephens page 170
+There are two possible reasons one might end up with bad comments like the ones shown in the previous code. First, the programmer may have taken a top-down design to its logical conclusion where the code is described in excruciating detail. That’s good programming practice, but it can result in redundant comments because each comment describes a code statement.
+
+Secondly, this kind of comment sometimes occurs is if the programmer added the comments after writing the code. After the code is written, it’s easy to just say what each line of code does and not why it is doing it. 
+
+It is because of these reasons that Stephens suggests that one way to write comments that explain what the program is supposed to be doing is to write the comments first. That lets you focus on the intent of the code and not get distracted by whatever code is sitting actually there in front of you.
+
 ***
 ### Problem 7.4, Stephens page 170
+One evident way to apply offensive programming to the code in Exercise 1 is to add validation code that validates the inputs (a and b) and result, and throws an exception if anything does not occur as planned. 
+
 ***
 ### Problem 7.5, Stephens page 170
+One could potentially add error-handling code to the GCD method, but that would not follow best practices. It is preferable for the code calling the GCD method to handle errors rather than for the method itself to do so. The GCD method should be able to output exceptions and pass them to the calling code, which then handles them accordingly. 
 ***
 ### Problem 7.7, Stephens page 170
+
+1.	Walk to the parking lot.
+2.	Find my car – it is a (insert color) (insert model).
+3.	Drive out of the Drollinger parking lot.
+4.	Turn right. 
+5.	Turn right again – be careful with the speed bump (it is really high).
+6.	Exit the back gates.
+7.	Drive through Loyola Blvd. until Manchester.
+8.	Turn right on Manchester.
+9.	Turn left on Lincoln.
+10.	Drive into the Ralph’s parking lot (front or back -whichever is available).
+11.	Buy groceries.
+12.	Put bags in the trunk and drive back to LMU.
+13.	Try to find a parking spot in Drollinger, If not successful, look for a spot on P2 of Uhall.
+14.	Park the car.
+15.	Take the groceries out with you.
+
+Assumptions
+
+a. I have a car, which is not true.  
+b. You have a driver license, and follow all traffic rules and regulations including traffic lights.  
+c. My car has enough gas to go on a round-trip to Ralph’s.  
+d. It is before 11.00 pm –the back gates close at 11:00 pm.  
+e. Ralph’s is open.  
+f. You have cash, credit or debit to pay for groceries.  
+
 ***
 ### Problem 8.1, Stephens page 199
 ***
