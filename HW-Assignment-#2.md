@@ -42,7 +42,7 @@ These classes draw different shapes, but they also have a lot in common. They al
 | backColor      | all       | 
 | upperLeft      | all       | 
 | width          | all       | 
-| upperLeft      | all       | 
+| height         | all       | 
 | fontFamily     | text      | 
 | fontStyle      | text      | 
 | fontSize       | text      | 
@@ -52,7 +52,9 @@ These classes draw different shapes, but they also have a lot in common. They al
 
 ***
 ### Problem 6.2, Stephens page 138
+![Shape Classes in ClassyDraw application](https://github.com/joaquinloustau/gurvich/blob/master/cmsi402/problem6.2.png)
 ***
 ### Problem 6.3, Stephens page 139
+![Inheritance Hierarchy Business Classes](https://github.com/joaquinloustau/gurvich/blob/master/cmsi402/Problem6.3.png)
 ***
 ### Problem 6.6, Stephens page 139
