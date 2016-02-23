@@ -28,6 +28,8 @@ After revising these specifications, one is able to notice that the ClassyDraw a
 ***
 ### Problem 5.8, Stephens page 116
 ![State Machine Diagram Floating Point](https://github.com/joaquinloustau/gurvich/blob/master/cmsi402/problem5.8.png)
+
+Credit: http://people.engr.ncsu.edu/efg/210/s99/Notes/fsm/
 ***
 ### Problem 6.1, Stephens page 138
 ***
