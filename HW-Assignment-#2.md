@@ -32,6 +32,24 @@ After revising these specifications, one is able to notice that the ClassyDraw a
 Credit: http://people.engr.ncsu.edu/efg/210/s99/Notes/fsm/
 ***
 ### Problem 6.1, Stephens page 138
+The program represents drawn objects as (you guessed it) objects, so it needs classes such as Rectangle, Ellipse, Polygon, Text, Line, Star, and Hypotrochoid.
+These classes draw different shapes, but they also have a lot in common. They all let you click their object to select it, move the object to the top or bottom of the drawing order, move the object, and so forth.
+
+
+| Property       | Classes   | 
+| -------------  |:---------:| 
+| frontColor     | all       | 
+| backColor      | all       | 
+| upperLeft      | all       | 
+| width          | all       | 
+| upperLeft      | all       | 
+| fontFamily     | text      | 
+| fontStyle      | text      | 
+| fontSize       | text      | 
+| numberOfPoints | star      | 
+| lineThickness  | rectangle, ellipse, star, line | 
+| fillColor      | rectangle, ellipse, star | 
+
 ***
 ### Problem 6.2, Stephens page 138
 ***
