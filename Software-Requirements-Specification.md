@@ -26,13 +26,14 @@ The remainder of this document is structured as follows: Section 5.2 contains Fu
 ```
 Category           Requirement
 ----------------   -----------------
-  IDE                Visual Studio
-  SDK                Kinect for Windows SDK 2.0 Public Preview
+  IDE                Xcode, Sublime
+  DBMS               Firebase
+  Storage            Amazon Simple Storage Service (S3)
 ```
 **5.4.2 Execution Environment Requirements**
 ```
 Category           Requirement
   ----------------   -----------------
-  IDE                Visual Studio
-  SDK                Kinect for Windows SDK 2.0 Public Preview
+  Operating System   iOS
+  Hardware           iPhone mobile phone
 ```
