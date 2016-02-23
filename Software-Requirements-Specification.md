@@ -8,6 +8,7 @@ The remainder of this document is structured as follows: Section 5.2 contains Fu
 **5.2.1 Graphical User Interface**   
 5.2.1.1 The Graphical User Interface (GUI) shall provide a menu system to access all functions of the application.   
 5.2.1.2 The GUI shall accept gestures on phone's screen.   
+5.2.1.3 These gestures shall be intuitive and not demand any effort by the user. 
 
 **5.2.2 Database Management Web Interface**   
 5.2.2.1 The Database Management Web Interface (DMWI) shall be displayed in a web page.  
@@ -19,7 +20,7 @@ The remainder of this document is structured as follows: Section 5.2 contains Fu
 5.2.2.7 The Database Management Web Interface shall allow unauthorized users to make queries of the 'works' database.
 
 ### 5.3. Performance Requirements
-5.3.1
+5.3.1 Search Results Return Time
 5.3.1.1 The application shall return the first 5 results of similar works within 8 seconds of the request.
 
 ### 5.4. Environment Requirements
