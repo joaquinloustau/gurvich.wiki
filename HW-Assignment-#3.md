@@ -67,6 +67,31 @@ f. You have cash, credit or debit to pay for groceries.
 
 ***
 ### Problem 8.1, Stephens page 199
+    private static int gcd(int a, int b) {
+     	int t;     
+        while(b != 0){  
+       	    t = a;         
+            a = b;         
+            b = t%b;    
+        }     
+        return a; 
+    }
+
+
+    private static boolean relativelyPrimeController (int a, int b) {     
+        return gcd(a,b) == 1; 
+    }
+
+    public class MyAssertEqualsTest {
+         int a = Math.floor(Math.random() * 1,000.000)
+         int b = Math.floor(Math.random() * 1,000.000)
+
+        public void myTest(){
+            assertEquals(isRelativelyPrime(a,b), relativelyPrimeController(a,b);
+        }
+    }
+
+
 ***
 ### Problem 8.3, Stephens page 199
 ***
