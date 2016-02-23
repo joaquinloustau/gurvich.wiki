@@ -87,3 +87,6 @@ One can now take an average of the three to get a rough estimate of (10 + 12.5 +
 
 ***
 ### Problem 8.12, Stephens page 200
+ If the testers do not find any bugs in common, then the equation for the Lincoln index would imply dividing by 0, giving one an infinite result. What this means is one cannot estimate how many bugs there are.
+
+One can obtain some sort of lower bound for the number of bugs; however, by pretending the testers found 1 bug in common. For example, if the testers found 4 and 7 bugs, respectively, then the lower bound index would be (4 x 7) / 1= 28 bugs.
