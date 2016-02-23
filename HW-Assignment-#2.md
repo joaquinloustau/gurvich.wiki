@@ -58,3 +58,4 @@ These classes draw different shapes, but they also have a lot in common. They al
 ![Inheritance Hierarchy Business Classes](https://github.com/joaquinloustau/gurvich/blob/master/cmsi402/Problem6.3.png)
 ***
 ### Problem 6.6, Stephens page 139
+![Modified Inheritance Hierarchy Business Classes](https://github.com/joaquinloustau/gurvich/blob/master/cmsi402/Problem6.6.png)
