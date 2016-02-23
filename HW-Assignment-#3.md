@@ -96,6 +96,10 @@ f. You have cash, credit or debit to pay for groceries.
 
 ***
 ### Problem 8.3, Stephens page 199
+I used a black-box test, since Problem 8.1 did not specify how IsRelativelyPrime is implemented, how it works. If one knew how IsRelativelyPrime was implemented, then one could write white-box and grey-box tests for it. 
+
+A exhaustive test could be performed, but with the values ranging from –1,000,000 to 1,000,000, there would be (1,000,000 – –1,000,000 + 1)<sup>2</sup> = 2,000,001<sup>2</sup> different pairs, a number way too large. If we chose a different (smaller) set of values, then an exhaustive test could be performed.
+
 ***
 ### Problem 8.5, Stephens page 199-200
 ***
