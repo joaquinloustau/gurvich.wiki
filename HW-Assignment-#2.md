@@ -27,7 +27,7 @@ First and foremost, one should revise the specifications of the ClassyDraw appli
 After revising these specifications, one is able to notice that the ClassyDraw application relies, in fact, more on operating systems tools than on database structures. These operating system tools include creating and deleting files, and also saving progress as the user edits the file –temp files. The user can therefore just save all the objects in different files, and be able to perform maintenance quite seamlessly. 
 ***
 ### Problem 5.8, Stephens page 116
-https://github.com/joaquinloustau/gurvich/blob/master/cmsi402/problem5.8.png
+![State Machine Diagram Floating Point](https://github.com/joaquinloustau/gurvich/blob/master/cmsi402/problem5.8.png)
 ***
 ### Problem 6.1, Stephens page 138
 ***
