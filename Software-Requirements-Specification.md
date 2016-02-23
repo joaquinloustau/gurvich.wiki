@@ -1,6 +1,6 @@
 ## 5. Software Requirements Specification for The Gurvich App
 ### 5.1 Introduction
-The system being designed is a native iOS app for the Gurvich Museum in Montevideo, Uruguay. The objective behind the Gurvich app is to enable users to take The Gurvich Museum wherever they go. Users of The Gurvich app will be able to hear from artists and curators, plan their visit, and see a calendar of events and exhibitions.
+The system being designed is a native iOS app for the Gurvich Museum in Montevideo, Uruguay. The objective behind the Gurvich app is to enable users to take The Gurvich Museum wherever they go. Users of The Gurvich app will be able to hear from artists and curators, plan their visit, and see a calendar of events and exhibition, among other things
 
 The remainder of this document is structured as follows: Section 5.2 contains Functional Requirements, Section 5.3 contains Performance Requirements, Section 5.4 contains Environment Requirements, Section 5.4.1 contains Development Environment Requirements and Section 5.4.2 contains Execution Environment Requirements. 
 
