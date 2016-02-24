@@ -1,13 +1,3 @@
-### Date: 2-30-16
-### Accomplishments since last report: 
-*  
-
-### Scheduled tasks to be done by next report:
-* 
-
-### Noteworthy risks, concern, or problems:
-* 
-
 ### Date: 2-23-16
 ### Accomplishments since last report: 
 * Google authentication 
