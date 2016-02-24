@@ -102,6 +102,7 @@ A exhaustive test could be performed, but with the values ranging from –1,000,
 
 ***
 ### Problem 8.5, Stephens page 199-200
+It was interesting to see that the AreRelativelyPrime implementation was very similar to my Java implementation in problem 8.1. My implementation, however, lacked coverage for special cases such as 0, 1 and -1. My initial version didn’t have restrictions on the values a and b , and the method had trouble handling the maximum and minimum possible integer values. That inspired me to restrict the allowed values.
 ***
 ### Problem 8.9, Stephens page 200
 Exhaustive tests are black-box tests because they don’t rely on knowledge of what happens inside the method they are testing.
