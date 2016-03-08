@@ -54,4 +54,6 @@ This section provides schedule information for the _The Gurvich App_ project. Th
 
 
 **4.4.2 Task / Resource Table**   
+![Task/Resource Table](https://github.com/joaquinloustau/gurvich/blob/master/cmsi402/Tasks-Resources.png)
+
 **4.4.3 Class Schedule (optional)**   
