@@ -1,4 +1,4 @@
-### Date: 3-8-16
+## Date: 3-8-16
 ### Accomplishments since last report: 
 * Populated database
 * Clean up admin access in Database Management Web Interface
@@ -10,7 +10,7 @@
 ### Noteworthy risks, concern, or problems:
 * Need to find a way to restrict which Google users have access to AWS S3 and Firebase
 
-### Date: 2-23-16
+## Date: 2-23-16
 ### Accomplishments since last report: 
 * Google authentication 
 * POST requests to AWS S3
@@ -25,5 +25,5 @@
 ### Noteworthy risks, concern, or problems:
 * Need to find a way to restrict which Google users have access to AWS S3 and Firebase
 
-'
+
  
