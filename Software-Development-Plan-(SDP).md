@@ -23,11 +23,15 @@ The system being designed is a native iOS app for the Gurvich Museum in Montevid
     * Trivia
 
 ### 4.2 Project Resources
+Resources are elements which must be managed, but will assist in the completion of the project. In the following subsections, describe as completely as possible all of the different resources that will be used during development.
+
 **4.2.1 Hardware Resources**
 * iPhone 5 
  * 32 GB 
  * iOS 9.2.1
 * iPad
+ * 16 GB 
+ * iOS 9.2.1
 * MacBook Pro 
   * MacBook Pro (Retina, 15-inch, Mid 2015)
   * OS X Yosemite Version 10.10.3
@@ -43,7 +47,15 @@ The system being designed is a native iOS app for the Gurvich Museum in Montevid
 * Sublime Text 2  -  Version 2.0.2, Build 2221
 
 ### 4.3 Project Organization
+The project is divided into four major units or 'teams', if it were a group project: Research and Development (R&D), Database Infrastructure (DI), Mobile Development (MD) and Testing & Debugging (T&D). 
 
+The Research and Development (R&D) unit is in charge of the bulk of the research work in terms of elucidating and discussing with the client projects needs and goals as well as finding the suitable technologies to satisfy these needs and accomplish these goals.
+
+The Database Infrastructure (DI) unit is responsible for developing a non-relational database system that meets the specifications of the client, as well as designing and implementing a Database Management Web Interface which allows authorized users from the museum staff to populate database -works catalog- from the browser.
+
+The Mobile Development (MD) unit has as its responsibility seeing the development of the mobile application from end to end. Using the database created by the DI unit, this team will make sure the mobile application meets all the requirements specified by the client while also being aesthetically pleasing. 
+
+The Testing & Debugging (T&D) is in charge of making sure every deliverable goes through under extensive testing and reporting any errors to the corresponding team.
 
 ### 4.4 Project Schedule
 This section provides schedule information for the _The Gurvich App_ project. The full details will be broken down into the following sections.
@@ -54,6 +66,4 @@ This section provides schedule information for the _The Gurvich App_ project. Th
 
 
 **4.4.2 Task / Resource Table**   
-![Task/Resource Table](https://github.com/joaquinloustau/gurvich/blob/master/cmsi402/Tasks-Resources.png)
-
-**4.4.3 Class Schedule (optional)**   
+![Task/Resource Table](https://github.com/joaquinloustau/gurvich/blob/master/cmsi402/Tasks-Resources.png) 
