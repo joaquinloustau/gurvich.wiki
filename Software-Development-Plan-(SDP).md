@@ -4,8 +4,7 @@ This Software Development Plan provides the details of the planned development f
 
 The development of this application intends to create a strong digital presence such that people would want to visit the museum at some point. Furthermore, the mobile app aims to bring the digital era to the Gurvich Museum in accordance with the standards of some of the most renown museums worldwide.
 
-The system being designed is a native iOS app for the Gurvich Museum in Montevideo, Uruguay. The objective behind the Gurvich app is to enable users to take The Gurvich Museum wherever they go. Users of The Gurvich app will be able to hear from artists and curators, plan their visit, and see a calendar of events and exhibition, among other things
-
+Users of The Gurvich app will be able to hear from artists and curators, plan their visit, and see a calendar of events and exhibitions. The content will be curated for both adults and children.
 
 
 **4.1.1 Project Deliverables**
