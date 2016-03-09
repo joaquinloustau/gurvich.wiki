@@ -6,20 +6,33 @@ The development of this application intends to create a strong digital presence 
 
 Users of The Gurvich app will be able to hear from artists and curators, plan their visit, and see a calendar of events and exhibitions. The content will be curated for both adults and children.
 
-
 **4.1.1 Project Deliverables**
-* Firebase Database
-* Database Managment Web Interface (DMWI)
- * Admin Access
- * Guest Access
-* iOS Application
- * Homepage
- * Adult Visitor Page
-   * Museum Map
-    * Permanent and Temporary Collections
- * Child Visitor Page
-   * Visit
-    * Trivia
+* **Firebase Database (2/10/16)**  
+The Firebase database stores all the information regarding to collections, exhibits, works and location of these works.
+
+* **Database Managment Web Interface (DMWI) (3/2/16)**  
+Database Management Web Interface which allows authorized users from the museum staff to populate database -works catalog- from the browser
+ * Admin Access (3/2/16)
+  Only admin users of the museum are allowed to post to the database.
+ * Guest Access (3/2/16)
+   Non admin users of the museum are not allowed to post to the database, but are allowed to query it.
+
+* **iOS Application  (4/5/16)**  
+The iOS Application will allow users to hear from artists and curators, plan their visit, and see a calendar of events and exhibitions. The content will be curated for both adults and children.
+
+ * Homepage (3/15/16)  
+Welcome page for the application. Contains basic information about the museum.
+ * Adult Visitor Page (3/29)
+   * Museum Map  
+TBD based on client's specifications.
+   * Permanent and Temporary Collections   
+TBD based on client's specifications.
+
+ * Child Visitor Page (4/5/16)
+   * Visit  
+TBD based on client's specifications.
+   * Trivia  
+TBD based on client's specifications.
 
 ### 4.2 Project Resources
 Resources are elements which must be managed, but will assist in the completion of the project. In the following subsections, describe as completely as possible all of the different resources that will be used during development.
