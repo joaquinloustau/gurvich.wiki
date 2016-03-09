@@ -22,16 +22,15 @@ The iOS Application will allow users to hear from artists and curators, plan the
 
  * Homepage (3/15/16)  
 Welcome page for the application. Contains basic information about the museum.
- * Adult Visitor Page (3/29)
+ * Adult Visitor Page (3/29/16)
    * Museum Map  
 TBD based on client's specifications.
-   * Permanent and Temporary Collections   
-TBD based on client's specifications.
-
+     * Permanent and Temporary Collections  
+TBD based on client's specifications.   
  * Child Visitor Page (4/5/16)
    * Visit  
 TBD based on client's specifications.
-   * Trivia  
+     * Trivia  
 TBD based on client's specifications.
 
 ### 4.2 Project Resources
