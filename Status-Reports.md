@@ -1,39 +1,27 @@
 ## Date: 3-29-16
 ### Accomplishments since last report: 
-* Populated database
-* Clean up admin access in Database Management Web Interface
-* No other major accomplishments (Spring Break)
+* Layout design
+* Skeleton for iOS App
 
 ### Scheduled tasks to be done by next report:
-* Initial homepage for iOS App
-
-### Noteworthy risks, concern, or problems:
-* Need to find a way to restrict which Google users have access to AWS S3 and Firebase
-
+* Calendar integration for event 
 
 ## Date: 3-22-16
 ### Accomplishments since last report: 
-* Populated database
-* Clean up admin access in Database Management Web Interface
-* No other major accomplishments (Spring Break)
+* Translation of Labels
 
 ### Scheduled tasks to be done by next report:
-* Initial homepage for iOS App
+* Basic layout of app in Xcode
 
 ### Noteworthy risks, concern, or problems:
-* Need to find a way to restrict which Google users have access to AWS S3 and Firebase
+* Need to do some Swift refreshing
 
 ## Date: 3-15-16
 ### Accomplishments since last report: 
-* Populated database
-* Clean up admin access in Database Management Web Interface
-* No other major accomplishments (Spring Break)
+* Buf fixes
 
 ### Scheduled tasks to be done by next report:
-* Initial homepage for iOS App
-
-### Noteworthy risks, concern, or problems:
-* Need to find a way to restrict which Google users have access to AWS S3 and Firebase
+* Translation of labels
 
 ## Date: 3-8-16
 ### Accomplishments since last report: 
