@@ -34,7 +34,7 @@ TBD based on client's specifications.
 TBD based on client's specifications.
 
 ### 4.2 Project Resources
-Resources are elements which must be managed, but will assist in the completion of the project. In the following subsections, describe as completely as possible all of the different resources that will be used during development.
+Resources are elements which must be managed, but will assist in the completion of the project.The following subsections, describe all of the different resources that will be used during development.
 
 **4.2.1 Hardware Resources**
 * iPhone 5 
