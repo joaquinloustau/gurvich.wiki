@@ -1,3 +1,41 @@
+## Date: 5-3-16
+### Accomplishments since last report: 
+* Layout design
+* Skeleton for iOS App
+
+## Date: 4-26-16
+### Accomplishments since last report: 
+* Layout design
+* Skeleton for iOS App
+
+### Scheduled tasks to be done by next report:
+* Calendar integration for event 
+
+## Date: 4-19-16
+### Accomplishments since last report: 
+* Layout design
+* Skeleton for iOS App
+
+### Scheduled tasks to be done by next report:
+* Calendar integration for event 
+
+## Date: 4-12-16
+### Accomplishments since last report: 
+* Layout design
+* Skeleton for iOS App
+
+### Scheduled tasks to be done by next report:
+* Calendar integration for event 
+
+
+## Date: 4-5-16
+### Accomplishments since last report: 
+* Layout design
+* Skeleton for iOS App
+
+### Scheduled tasks to be done by next report:
+* Calendar integration for event 
+
 ## Date: 3-29-16
 ### Accomplishments since last report: 
 * Layout design
